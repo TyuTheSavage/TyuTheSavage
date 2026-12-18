@@ -96,11 +96,11 @@ A university hardware project combining ESP32, Arduino, Bluetooth audio, I2S amp
 
 ---
 
-## `$ activity --graph`
+## `$ activity --snake`
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/TyuTheSavage/TyuTheSavage/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TyuTheSavage/TyuTheSavage/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
+</p>
 
 ---
 
