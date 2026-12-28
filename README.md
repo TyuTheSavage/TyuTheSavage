@@ -90,9 +90,9 @@ A university hardware project combining ESP32, Arduino, Bluetooth audio, I2S amp
 ## `$ github --stats`
 
 
-<img src="https://github-readme-stats.vercel.app/api?username=TyuTheSavage&show_icons=true&theme=tokyonight&card_width=495" width="100%" />
+<img src="https://github-stats-extended.vercel.app/api?username=TyuTheSavage&show_icons=true&theme=tokyonight&card_width=495" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TyuTheSavage&layout=compact&theme=tokyonight&card_width=495" width="100%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TyuTheSavage&layout=compact&theme=tokyonight&card_width=495" width="100%" />
 
 
 ---
