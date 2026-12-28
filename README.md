@@ -79,7 +79,7 @@ A university hardware project combining ESP32, Arduino, Bluetooth audio, I2S amp
 
 ### 🖥️ More Projects
 
-- [vodk-rutr](https://github.com/TyuTheSavage/vodka-rutr)
+- [vodka-rutr](https://github.com/TyuTheSavage/vodka-rutr)
 - [pengu-rutr](https://github.com/TyuTheSavage/pengu-rutr)
 - [Nolvus Dashboard Autoclicker](https://github.com/TyuTheSavage/Nolvus-Dashboard-Autoclicker)
 - [War Era Utility](https://github.com/TyuTheSavage/War-Era-Utility)
